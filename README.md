@@ -20,3 +20,11 @@ npx serve dist
 npm install
 npm run android:apk
 ```
+
+## توصيل محادثة GitHub Models
+
+1. افتح المشروع على Vercel واربطه بالمستودع.
+2. أضف متغير البيئة `GITHUB_MODELS_TOKEN` بقيمة PAT صالح لـ GitHub Models.
+3. انشر المشروع.
+4. في التطبيق، افتح الإعدادات وأدخل رابط نشر Vercel، مثال:
+   `https://kadi-ai.vercel.app`
